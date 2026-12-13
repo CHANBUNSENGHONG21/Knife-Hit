@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: 828a72e5f03c8834aabf8a43182b7b0d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7944262501876010760
+    second: OuterOrbitRing_0
+  - first:
+      213: -1794369886869281217
+    second: OuterOrbitRing_1
+  - first:
+      213: 6471607043342036554
+    second: OuterOrbitRing_2
+  - first:
+      213: 3512676999015754090
+    second: OuterOrbitRing_3
+  - first:
+      213: 4350624768287626995
+    second: OuterOrbitRing_4
+  - first:
+      213: 7875938976173143
+    second: OuterOrbitRing_5
+  - first:
+      213: -4961783467202268438
+    second: OuterOrbitRing_6
+  - first:
+      213: 7677882164573241568
+    second: OuterOrbitRing_7
+  - first:
+      213: 250479159111633362
+    second: OuterOrbitRing_8
+  - first:
+      213: 7749169505811263460
+    second: OuterOrbitRing_9
+  - first:
+      213: -1278137692117455593
+    second: OuterOrbitRing_10
+  - first:
+      213: -834828450077076331
+    second: OuterOrbitRing_11
+  - first:
+      213: -5646526827028911709
+    second: OuterOrbitRing_12
+  - first:
+      213: 1998029263247816383
+    second: OuterOrbitRing_13
+  - first:
+      213: 2188151569414593992
+    second: OuterOrbitRing_14
+  - first:
+      213: 6388753892287806932
+    second: OuterOrbitRing_15
+  - first:
+      213: -8406360268043305644
+    second: OuterOrbitRing_16
+  - first:
+      213: 7653661433694263241
+    second: OuterOrbitRing_17
+  - first:
+      213: -7706351662357994673
+    second: OuterOrbitRing_18
+  - first:
+      213: -3362105216511833387
+    second: OuterOrbitRing_19
+  - first:
+      213: -2005893245859934516
+    second: OuterOrbitRing_20
+  - first:
+      213: 6207339315827017266
+    second: OuterOrbitRing_21
+  - first:
+      213: 8014101233773158428
+    second: OuterOrbitRing_22
+  - first:
+      213: -2440007046939855733
+    second: OuterOrbitRing_23
+  - first:
+      213: -3362249776101328231
+    second: OuterOrbitRing_24
+  - first:
+      213: -1914448777454009375
+    second: OuterOrbitRing_25
+  - first:
+      213: 5058461689839491189
+    second: OuterOrbitRing_26
+  - first:
+      213: -8525697623501234788
+    second: OuterOrbitRing_27
+  - first:
+      213: 713536380848829272
+    second: OuterOrbitRing_28
+  - first:
+      213: -7643872646793609878
+    second: OuterOrbitRing_29
+  - first:
+      213: 4319384106701837171
+    second: OuterOrbitRing_30
+  - first:
+      213: 3213636720017559262
+    second: OuterOrbitRing_31
+  - first:
+      213: 8589771544061110215
+    second: OuterOrbitRing_32
+  - first:
+      213: 6651823250723196059
+    second: OuterOrbitRing_33
+  - first:
+      213: 6562378547700016997
+    second: OuterOrbitRing_34
+  - first:
+      213: 2261308172432803027
+    second: OuterOrbitRing_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OuterOrbitRing_0
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 480
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f86caa7a0bf3e60800000000000000
+      internalID: 7944262501876010760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_1
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 488
+        width: 25
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36af79481e1917e0800000000000000
+      internalID: -1794369886869281217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_2
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 485
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e61506154cfc950800000000000000
+      internalID: 6471607043342036554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_3
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 475
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69e401ae198fb030800000000000000
+      internalID: 3512676999015754090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_4
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 466
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6dcc81d26806c30800000000000000
+      internalID: 4350624768287626995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_5
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 458
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c82f0ff1bfb1000800000000000000
+      internalID: 7875938976173143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_6
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 446
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2b009a934342bb0800000000000000
+      internalID: -4961783467202268438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_7
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 434
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e002b646215d8a60800000000000000
+      internalID: 7677882164573241568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_8
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 419
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9cc76d771e97300800000000000000
+      internalID: 250479159111633362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_9
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 406
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef6b22db949a8b60800000000000000
+      internalID: 7749169505811263460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_10
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 388
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d2d477a84234ee0800000000000000
+      internalID: -1278137692117455593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_11
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 372
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59414c0a2f71a64f0800000000000000
+      internalID: -834828450077076331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_12
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 353
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a96a3474c183a1b0800000000000000
+      internalID: -5646526827028911709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_13
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 336
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6b8b6670d6abb10800000000000000
+      internalID: 1998029263247816383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_14
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 314
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd9ba15240ed5e10800000000000000
+      internalID: 2188151569414593992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_15
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 296
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd7533e0d969a850800000000000000
+      internalID: 6388753892287806932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_16
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 274
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d325100eb965b80800000000000000
+      internalID: -8406360268043305644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_17
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 255
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7147ae584473a60800000000000000
+      internalID: 7653661433694263241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_18
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 233
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4329ea3ef98d0590800000000000000
+      internalID: -7706351662357994673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_19
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 214
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da03586e176751d0800000000000000
+      internalID: -3362105216511833387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_20
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 192
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccec92778b2a924e0800000000000000
+      internalID: -2005893245859934516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_21
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 174
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2368f284836e42650800000000000000
+      internalID: 6207339315827017266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_22
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 153
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10a1119c9ec73f60800000000000000
+      internalID: 8014101233773158428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_23
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 137
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8433bdb48a532ed0800000000000000
+      internalID: -2440007046939855733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_24
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 118
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99af75184a3e651d0800000000000000
+      internalID: -3362249776101328231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_25
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 103
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e34c27eaf28e65e0800000000000000
+      internalID: -1914448777454009375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_26
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 86
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5781ec42b14433640800000000000000
+      internalID: 5058461689839491189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_27
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 74
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d11d8be23aea980800000000000000
+      internalID: -8525697623501234788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_28
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 60
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853ffc2de8df6e900800000000000000
+      internalID: 713536380848829272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_29
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 50
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6dba83a3528be590800000000000000
+      internalID: -7643872646793609878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_30
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 39
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3735e60c5f881fb30800000000000000
+      internalID: 4319384106701837171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_31
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 32
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede4ccdf191299c20800000000000000
+      internalID: 3213636720017559262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_32
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 25
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7658175bff43770800000000000000
+      internalID: 8589771544061110215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_33
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 19
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c4a00f006005c50800000000000000
+      internalID: 6651823250723196059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_34
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 18
+        width: 25
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567ad492580421b50800000000000000
+      internalID: 6562378547700016997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OuterOrbitRing_35
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 22
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d48b894dc7c16f10800000000000000
+      internalID: 2261308172432803027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OuterOrbitRing_0: 7944262501876010760
+      OuterOrbitRing_1: -1794369886869281217
+      OuterOrbitRing_10: -1278137692117455593
+      OuterOrbitRing_11: -834828450077076331
+      OuterOrbitRing_12: -5646526827028911709
+      OuterOrbitRing_13: 1998029263247816383
+      OuterOrbitRing_14: 2188151569414593992
+      OuterOrbitRing_15: 6388753892287806932
+      OuterOrbitRing_16: -8406360268043305644
+      OuterOrbitRing_17: 7653661433694263241
+      OuterOrbitRing_18: -7706351662357994673
+      OuterOrbitRing_19: -3362105216511833387
+      OuterOrbitRing_2: 6471607043342036554
+      OuterOrbitRing_20: -2005893245859934516
+      OuterOrbitRing_21: 6207339315827017266
+      OuterOrbitRing_22: 8014101233773158428
+      OuterOrbitRing_23: -2440007046939855733
+      OuterOrbitRing_24: -3362249776101328231
+      OuterOrbitRing_25: -1914448777454009375
+      OuterOrbitRing_26: 5058461689839491189
+      OuterOrbitRing_27: -8525697623501234788
+      OuterOrbitRing_28: 713536380848829272
+      OuterOrbitRing_29: -7643872646793609878
+      OuterOrbitRing_3: 3512676999015754090
+      OuterOrbitRing_30: 4319384106701837171
+      OuterOrbitRing_31: 3213636720017559262
+      OuterOrbitRing_32: 8589771544061110215
+      OuterOrbitRing_33: 6651823250723196059
+      OuterOrbitRing_34: 6562378547700016997
+      OuterOrbitRing_35: 2261308172432803027
+      OuterOrbitRing_4: 4350624768287626995
+      OuterOrbitRing_5: 7875938976173143
+      OuterOrbitRing_6: -4961783467202268438
+      OuterOrbitRing_7: 7677882164573241568
+      OuterOrbitRing_8: 250479159111633362
+      OuterOrbitRing_9: 7749169505811263460
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
